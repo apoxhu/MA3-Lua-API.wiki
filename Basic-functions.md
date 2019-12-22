@@ -1,5 +1,6 @@
 ## Print functions:
->You can use [printf](http://lua-users.org/wiki/LuaPrintf) functionality on all of the following commands.  
+>You can use [printf](http://lua-users.org/wiki/LuaPrintf) functionality on all of the following commands.
+
 `Echo ( string:format ... ) `  
 Returns nothing.  
 Prints information on system console.  
@@ -7,17 +8,14 @@ Prints information on system console.
 `Printf ( string:format ... )`  
 Returns nothing.  
 Prints information on command line feedback.  
-You can use [printf](http://lua-users.org/wiki/LuaPrintf) functionality.  
 
 `ErrEcho ( string:format ... )`  
 Returns nothing.  
 Prints information on system console as an error (with red text).  
-You can use [printf](http://lua-users.org/wiki/LuaPrintf) functionality.
 
 `ErrPrintf ( string:format ... )`  
 Returns nothing.  
 Prints information on command line feedback as an error (with red text).  
-You can use [printf](http://lua-users.org/wiki/LuaPrintf) functionality.
 
 
 ## Running commands:
