@@ -8,27 +8,31 @@
 ## Configurable popups:
 `MessageBox ( table:setup )`  
  Returns a table with the following items:
-`{  
-  success:boolean,  
-  result:integer,  
-  inputs:{array of [name:string] = value:string},  
-  states:{array of [name:string] = state:boolean}  
-}`  
+```
+{
+  success:boolean,
+  result:integer,
+  inputs:{array of [name:string] = value:string},
+  states:{array of [name:string] = state:boolean}
+}
+```
 Setup table is:  
-`{  
-  title:string,  
-  message:string,  
-  [ titleTextColor:string, ]  
-  [ messageTextColor:string, ]  
-  [ backColor:string, ]  
-  [timeout:number (ms), ]  
-  [timeoutResultCancel:boolean, ]  
-  [timeoutResultID:number, ]  
-  [icon:string, ]  
-  [display:(integer|lightuserdata), ]  
-  commands:{array of {value:integer, name:string}},  
-  inputs:{array of {name:string, value:string, blackFilter:string, whiteFilter:string, vkPlugin:string, maxTextLength:integer}},  
-  states:{array of {name:string, state:boolean[,group:integer]}}`
+```{
+  title:string,
+  message:string,
+  [ titleTextColor:string, ]
+  [ messageTextColor:string, ]
+  [ backColor:string, ]
+  [timeout:number (ms), ]
+  [timeoutResultCancel:boolean, ]
+  [timeoutResultID:number, ]
+  [icon:string, ]
+  [display:(integer|lightuserdata), ]
+  commands:{array of {value:integer, name:string}},
+  inputs:{array of {name:string, value:string, blackFilter:string, whiteFilter:string, vkPlugin:string, maxTextLength:integer}},
+  states:{array of {name:string, state:boolean[,group:integer]}
+}
+```
 
 `MessageBox({title='Test', message='Hello World!', commands={{name='Close'}}})
 PopupInput ( [string:title], UIcaller:lightuserdata, table:{{'str'|'int'|'lua'|'handle', name, type-dependent}...}[, string:selectedValue[, integer:x, integer:y]] )`  
