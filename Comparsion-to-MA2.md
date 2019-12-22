@@ -7,5 +7,8 @@
 * gma.export_json is now ExportJson
 * gma.export_csv is now ExportCSV
 * gma.time is now Time
+* gma.textinput is now TextInput
+* gma.timer is now Timer
+* gma.gui.progress functions also moved to global
 
-gma.obj has been completely rewritten.
+Lot more has been completely rewritten. Root, Programmer, ShowData and a lot more can now be accessed from plugins.
