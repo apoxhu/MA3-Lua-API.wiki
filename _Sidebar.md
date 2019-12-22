@@ -4,3 +4,4 @@
 ### API functions:
 * [Basic functions](Basic-functions)
 * [GUI functions](GUI-functions)
+* [Host functions](Host-functions)
