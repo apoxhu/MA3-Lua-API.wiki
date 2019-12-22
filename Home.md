@@ -5,16 +5,7 @@ Intention of this wiki repo is to give an unofficial API description for the Gra
 Contribution to the wiki are welcome.
 
 
-MA3 LUA API is running on LUA 5.3.
+MA3 LUA API is running on top of [LUA 5.3 (see manual)](https://www.lua.org/manual/5.3/).
 It has coroutines and the following modules pre-installed:
-* ftp
-* headers
-* http
-* ltn12
-* mbox
-* mime
-* mobdebug
-* smtp
-* socket
-* tp
-* url
+* [LuaSocket](http://w3.impa.br/~diego/software/luasocket/reference.html)
+* [MobDebug](https://github.com/pkulchenko/MobDebug)
