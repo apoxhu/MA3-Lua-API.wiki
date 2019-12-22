@@ -1,8 +1,8 @@
 ## Print functions:
+>You can use [printf](http://lua-users.org/wiki/LuaPrintf) functionality on all of the following commands.  
 `Echo ( string:format ... ) `  
 Returns nothing.  
 Prints information on system console.  
-You can use [printf](http://lua-users.org/wiki/LuaPrintf) functionality.  
 
 `Printf ( string:format ... )`  
 Returns nothing.  
