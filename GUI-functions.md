@@ -17,7 +17,8 @@
 }
 ```
 Setup table is:  
-```{
+```
+{
   title:string,
   message:string,
   [ titleTextColor:string, ]
@@ -44,7 +45,7 @@ PopupInput ( [string:title], UIcaller:lightuserdata, table:{{'str'|'int'|'lua'|'
 `CloseAllOverlays ()`  
   Returns nothing.
 
-`DeskLocked ()`
+`DeskLocked ()`  
   Returns bool:locked
   
 `GetDisplayByIndex (...)`
